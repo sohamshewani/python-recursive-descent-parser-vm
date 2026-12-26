@@ -1,0 +1,9 @@
+import unittest
+from src.vm import run_parser_and_vm
+class TestParserAndVM(unittest.TestCase):
+    def test_example(self):
+        input_code = """<insert example code here>""
+        result = run_parser_and_vm(input_code)
+        self.assertEqual(result, <expected_result>)
+if __name__ == '__main__':
+    unittest.main()

@@ -1,0 +1,7 @@
+# src/main.py
+from src.parser import parse_code
+from src.vm import run_parser_and_vm
+if __name__ == '__main__':
+    input_code = """<insert example code here>""
+    result = run_parser_and_vm(input_code)
+    print(result)
